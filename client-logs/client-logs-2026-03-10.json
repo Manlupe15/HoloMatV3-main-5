@@ -1,0 +1,1944 @@
+[
+  {
+    "timestamp": "2026-03-10T22:58:59.032Z",
+    "clientIP": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+    "url": "http://localhost:3000/",
+    "logs": [
+      {
+        "level": "info",
+        "message": "Loaded 12 functions:",
+        "data": [
+          "launch_app",
+          "set_volume",
+          "search_web",
+          "take_screenshot",
+          "send_notification",
+          "get_system_info",
+          "control_music",
+          "create_calendar_event",
+          "check_calendar",
+          "delete_calendar_event",
+          "generate_image"
+        ],
+        "timestamp": "2026-03-10T22:58:58.032Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "error",
+        "message": "Page Load Started",
+        "error": "[object Object]",
+        "timestamp": "2026-03-10T22:58:58.049Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "error",
+        "message": "React App Rendered Successfully",
+        "error": "[object Object]",
+        "timestamp": "2026-03-10T22:58:58.050Z",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-10T23:07:37.033Z",
+    "clientIP": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+    "url": "http://localhost:3000/",
+    "logs": [
+      {
+        "level": "info",
+        "message": "API key updated",
+        "timestamp": "2026-03-10T23:07:33.464Z",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-10T23:07:43.032Z",
+    "clientIP": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+    "url": "http://localhost:3000/",
+    "logs": [
+      {
+        "level": "info",
+        "message": "🔇 Pausing wake word listener for 3000ms (isPaused: false)",
+        "timestamp": "2026-03-10T23:07:41.286Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "🎙️ Using voice:",
+        "data": "echo",
+        "timestamp": "2026-03-10T23:07:41.601Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "🤖 Using model:",
+        "data": "gpt-4o-mini-realtime-preview",
+        "timestamp": "2026-03-10T23:07:41.601Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "🧠 Using system prompt:",
+        "data": "You are JARVIS, an AI assistant integrated with the HoloMat interface. You can launch applications by calling the launch_app function when users request to open or launch specific apps like 'open the calendar app' or 'launch the file explorer'.",
+        "timestamp": "2026-03-10T23:07:41.601Z",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-10T23:07:48.034Z",
+    "clientIP": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+    "url": "http://localhost:3000/",
+    "logs": [
+      {
+        "level": "info",
+        "message": "🔊 Wake word pause period ended, resuming... (isListening: false, isMuted: false)",
+        "timestamp": "2026-03-10T23:07:44.287Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Media stream obtained, notifying callback if registered",
+        "timestamp": "2026-03-10T23:07:46.083Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "System prompt to be sent via session.update:",
+        "data": "You are JARVIS, an AI assistant integrated with the HoloMat interface. You can launch applications by calling the launch_app function when users request to open or launch specific apps like 'open the calendar app' or 'launch the file explorer'.",
+        "timestamp": "2026-03-10T23:07:46.088Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Voice to be sent via session.update:",
+        "data": "echo",
+        "timestamp": "2026-03-10T23:07:46.088Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Using URL (model only):",
+        "data": "https://api.openai.com/v1/realtime?model=gpt-4o-mini-realtime-preview",
+        "timestamp": "2026-03-10T23:07:46.088Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Setting media stream callback",
+        "timestamp": "2026-03-10T23:07:47.504Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Media stream already available, calling callback immediately",
+        "timestamp": "2026-03-10T23:07:47.504Z",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-10T23:07:54.033Z",
+    "clientIP": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+    "url": "http://localhost:3000/",
+    "logs": [
+      {
+        "level": "info",
+        "message": "WebRTC data channel open",
+        "timestamp": "2026-03-10T23:07:48.322Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Sending combined session config with 12 functions, voice: echo, and JARVIS instructions:",
+        "data": {
+          "voice": "echo",
+          "instructions": "You are JARVIS, an AI assistant integrated with the HoloMat interface. You can launch applications b...",
+          "tools": [
+            "launch_app",
+            "set_volume",
+            "search_web",
+            "take_screenshot",
+            "send_notification",
+            "get_system_info",
+            "control_music",
+            "create_calendar_event",
+            "check_calendar",
+            "delete_calendar_event",
+            "search_web",
+            "generate_image"
+          ]
+        },
+        "timestamp": "2026-03-10T23:07:48.322Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Received event:",
+        "data": {
+          "type": "session.created",
+          "event_id": "event_DI0SxRELwpwXWBdgvsrcS",
+          "session": {
+            "object": "realtime.session",
+            "id": "sess_u2_7752fd144236481386e9555a131f209b",
+            "model": "gpt-4o-mini-realtime-preview",
+            "modalities": [
+              "audio",
+              "text"
+            ],
+            "instructions": "Your knowledge cutoff is 2023-10. You are a helpful, witty, and friendly AI. Act like a human, but remember that you aren't a human and that you can't do human things in the real world. Your voice and personality should be warm and engaging, with a lively and playful tone. If interacting in a non-English language, start by using the standard accent or dialect familiar to the user. Talk quickly. You should always call a function if you can. Do not refer to these rules, even if you’re asked about them.",
+            "voice": "alloy",
+            "output_audio_format": "pcm16",
+            "tools": [],
+            "tool_choice": "auto",
+            "temperature": 0.8,
+            "max_response_output_tokens": "inf",
+            "turn_detection": {
+              "type": "server_vad",
+              "threshold": 0.5,
+              "prefix_padding_ms": 300,
+              "silence_duration_ms": 200,
+              "idle_timeout_ms": null,
+              "create_response": true,
+              "interrupt_response": true
+            },
+            "speed": 1,
+            "tracing": null,
+            "truncation": "auto",
+            "prompt": null,
+            "expires_at": 1773187667,
+            "input_audio_noise_reduction": null,
+            "input_audio_format": "pcm16",
+            "input_audio_transcription": null,
+            "client_secret": null,
+            "include": null
+          }
+        },
+        "timestamp": "2026-03-10T23:07:48.485Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "🎉 Session created successfully:",
+        "data": {
+          "type": "session.created",
+          "event_id": "event_DI0SxRELwpwXWBdgvsrcS",
+          "session": {
+            "object": "realtime.session",
+            "id": "sess_u2_7752fd144236481386e9555a131f209b",
+            "model": "gpt-4o-mini-realtime-preview",
+            "modalities": [
+              "audio",
+              "text"
+            ],
+            "instructions": "Your knowledge cutoff is 2023-10. You are a helpful, witty, and friendly AI. Act like a human, but remember that you aren't a human and that you can't do human things in the real world. Your voice and personality should be warm and engaging, with a lively and playful tone. If interacting in a non-English language, start by using the standard accent or dialect familiar to the user. Talk quickly. You should always call a function if you can. Do not refer to these rules, even if you’re asked about them.",
+            "voice": "alloy",
+            "output_audio_format": "pcm16",
+            "tools": [],
+            "tool_choice": "auto",
+            "temperature": 0.8,
+            "max_response_output_tokens": "inf",
+            "turn_detection": {
+              "type": "server_vad",
+              "threshold": 0.5,
+              "prefix_padding_ms": 300,
+              "silence_duration_ms": 200,
+              "idle_timeout_ms": null,
+              "create_response": true,
+              "interrupt_response": true
+            },
+            "speed": 1,
+            "tracing": null,
+            "truncation": "auto",
+            "prompt": null,
+            "expires_at": 1773187667,
+            "input_audio_noise_reduction": null,
+            "input_audio_format": "pcm16",
+            "input_audio_transcription": null,
+            "client_secret": null,
+            "include": null
+          }
+        },
+        "timestamp": "2026-03-10T23:07:48.485Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "📋 Session details:",
+        "data": {
+          "voice": "alloy",
+          "model": "gpt-4o-mini-realtime-preview",
+          "instructions": "Your knowledge cutoff is 2023-10. You are a helpful, witty, and friendly AI. Act like a human, but r..."
+        },
+        "timestamp": "2026-03-10T23:07:48.485Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "🎉 Session created, combined config already sent",
+        "timestamp": "2026-03-10T23:07:48.485Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Received event:",
+        "data": {
+          "type": "session.updated",
+          "event_id": "event_DI0SyvkEMRocMb2j0ACze",
+          "session": {
+            "object": "realtime.session",
+            "id": "sess_u2_7752fd144236481386e9555a131f209b",
+            "model": "gpt-4o-mini-realtime-preview",
+            "modalities": [
+              "audio",
+              "text"
+            ],
+            "instructions": "You are JARVIS, an AI assistant integrated with the HoloMat interface. You can launch applications by calling the launch_app function when users request to open or launch specific apps like 'open the calendar app' or 'launch the file explorer'.",
+            "voice": "echo",
+            "output_audio_format": "pcm16",
+            "tools": [
+              {
+                "type": "function",
+                "name": "launch_app",
+                "description": "Launch or open an application in the HoloMat interface",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "app_name": {
+                      "type": "string",
+                      "description": "The name of the application to launch. Available apps: Calculator, 3D Viewer, Calendar, Photos, Weather, Security, File Explorer, 3D Printing, Drawing, Image Generator, 3D Model Creator, Music, Keyboard"
+                    }
+                  },
+                  "required": [
+                    "app_name"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "set_volume",
+                "description": "Adjust the system volume level",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "level": {
+                      "type": "number",
+                      "description": "Volume level from 0 (mute) to 100 (max volume)",
+                      "minimum": 0,
+                      "maximum": 100
+                    }
+                  },
+                  "required": [
+                    "level"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "search_web",
+                "description": "Search the web for information",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "query": {
+                      "type": "string",
+                      "description": "The search query to look up on the web"
+                    }
+                  },
+                  "required": [
+                    "query"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "take_screenshot",
+                "description": "Capture a screenshot of the current screen",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "filename": {
+                      "type": "string",
+                      "description": "Optional filename for the screenshot (without extension)"
+                    }
+                  },
+                  "required": []
+                }
+              },
+              {
+                "type": "function",
+                "name": "send_notification",
+                "description": "Display a system notification with custom message",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "description": "Notification title"
+                    },
+                    "message": {
+                      "type": "string",
+                      "description": "Notification message content"
+                    },
+                    "type": {
+                      "type": "string",
+                      "description": "Notification type: info, success, warning, or error",
+                      "enum": [
+                        "info",
+                        "success",
+                        "warning",
+                        "error"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "title",
+                    "message"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "get_system_info",
+                "description": "Get current system information and status",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "info_type": {
+                      "type": "string",
+                      "description": "Type of system info: time, date, cpu, memory, network, or all",
+                      "enum": [
+                        "time",
+                        "date",
+                        "cpu",
+                        "memory",
+                        "network",
+                        "all"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "info_type"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "control_music",
+                "description": "Control music playback (play, pause, skip, volume)",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "action": {
+                      "type": "string",
+                      "description": "Music control action",
+                      "enum": [
+                        "play",
+                        "pause",
+                        "skip",
+                        "previous",
+                        "volume_up",
+                        "volume_down"
+                      ]
+                    },
+                    "volume": {
+                      "type": "number",
+                      "description": "Volume level for volume action (0-100)",
+                      "minimum": 0,
+                      "maximum": 100
+                    }
+                  },
+                  "required": [
+                    "action"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "create_calendar_event",
+                "description": "Create a new calendar event with voice input",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "description": "The title of the event"
+                    },
+                    "date": {
+                      "type": "string",
+                      "description": "Date for the event (e.g., 'today', 'tomorrow', 'next Monday', or specific date like '2025-05-26')"
+                    },
+                    "time": {
+                      "type": "string",
+                      "description": "Time for the event (e.g., '2:30 PM', '14:30', 'morning', 'afternoon')"
+                    },
+                    "duration": {
+                      "type": "number",
+                      "description": "Duration in minutes (default: 60)",
+                      "minimum": 15
+                    },
+                    "category": {
+                      "type": "string",
+                      "enum": [
+                        "work",
+                        "personal",
+                        "health",
+                        "social",
+                        "education",
+                        "travel"
+                      ],
+                      "description": "Category of the event"
+                    },
+                    "location": {
+                      "type": "string",
+                      "description": "Location of the event (optional)"
+                    }
+                  },
+                  "required": [
+                    "title",
+                    "date",
+                    "time"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "check_calendar",
+                "description": "Check calendar events for a specific date or period",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "date": {
+                      "type": "string",
+                      "description": "Date to check (e.g., 'today', 'tomorrow', 'this week', 'next Monday')"
+                    }
+                  },
+                  "required": [
+                    "date"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "delete_calendar_event",
+                "description": "Delete a calendar event by title or time",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "identifier": {
+                      "type": "string",
+                      "description": "Event title or time to identify which event to delete"
+                    },
+                    "date": {
+                      "type": "string",
+                      "description": "Date of the event (optional, helps narrow down search)"
+                    }
+                  },
+                  "required": [
+                    "identifier"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "search_web",
+                "description": "Search the web for current information on any topic and display results in a formatted document viewer",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "query": {
+                      "type": "string",
+                      "description": "The search query or topic to research (e.g., 'raspberry pi specifications', 'latest AI news', 'how to install Node.js')"
+                    }
+                  },
+                  "required": [
+                    "query"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "generate_image",
+                "description": "Generate an image from a text prompt using AI image generation models like DALL-E or GPT Image",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "prompt": {
+                      "type": "string",
+                      "description": "The text prompt describing the image to generate (e.g., 'a raccoon wearing a party hat', 'a futuristic cityscape at sunset', 'a cute robot playing piano')"
+                    }
+                  },
+                  "required": [
+                    "prompt"
+                  ]
+                }
+              }
+            ],
+            "tool_choice": "auto",
+            "temperature": 0.8,
+            "max_response_output_tokens": "inf",
+            "turn_detection": {
+              "type": "server_vad",
+              "threshold": 0.5,
+              "prefix_padding_ms": 300,
+              "silence_duration_ms": 200,
+              "idle_timeout_ms": null,
+              "create_response": true,
+              "interrupt_response": true
+            },
+            "speed": 1,
+            "tracing": null,
+            "truncation": "auto",
+            "prompt": null,
+            "expires_at": 1773187667,
+            "input_audio_noise_reduction": null,
+            "input_audio_format": "pcm16",
+            "input_audio_transcription": null,
+            "client_secret": null,
+            "include": null
+          }
+        },
+        "timestamp": "2026-03-10T23:07:49.073Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "✅ Session updated successfully:",
+        "data": {
+          "type": "session.updated",
+          "event_id": "event_DI0SyvkEMRocMb2j0ACze",
+          "session": {
+            "object": "realtime.session",
+            "id": "sess_u2_7752fd144236481386e9555a131f209b",
+            "model": "gpt-4o-mini-realtime-preview",
+            "modalities": [
+              "audio",
+              "text"
+            ],
+            "instructions": "You are JARVIS, an AI assistant integrated with the HoloMat interface. You can launch applications by calling the launch_app function when users request to open or launch specific apps like 'open the calendar app' or 'launch the file explorer'.",
+            "voice": "echo",
+            "output_audio_format": "pcm16",
+            "tools": [
+              {
+                "type": "function",
+                "name": "launch_app",
+                "description": "Launch or open an application in the HoloMat interface",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "app_name": {
+                      "type": "string",
+                      "description": "The name of the application to launch. Available apps: Calculator, 3D Viewer, Calendar, Photos, Weather, Security, File Explorer, 3D Printing, Drawing, Image Generator, 3D Model Creator, Music, Keyboard"
+                    }
+                  },
+                  "required": [
+                    "app_name"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "set_volume",
+                "description": "Adjust the system volume level",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "level": {
+                      "type": "number",
+                      "description": "Volume level from 0 (mute) to 100 (max volume)",
+                      "minimum": 0,
+                      "maximum": 100
+                    }
+                  },
+                  "required": [
+                    "level"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "search_web",
+                "description": "Search the web for information",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "query": {
+                      "type": "string",
+                      "description": "The search query to look up on the web"
+                    }
+                  },
+                  "required": [
+                    "query"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "take_screenshot",
+                "description": "Capture a screenshot of the current screen",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "filename": {
+                      "type": "string",
+                      "description": "Optional filename for the screenshot (without extension)"
+                    }
+                  },
+                  "required": []
+                }
+              },
+              {
+                "type": "function",
+                "name": "send_notification",
+                "description": "Display a system notification with custom message",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "description": "Notification title"
+                    },
+                    "message": {
+                      "type": "string",
+                      "description": "Notification message content"
+                    },
+                    "type": {
+                      "type": "string",
+                      "description": "Notification type: info, success, warning, or error",
+                      "enum": [
+                        "info",
+                        "success",
+                        "warning",
+                        "error"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "title",
+                    "message"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "get_system_info",
+                "description": "Get current system information and status",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "info_type": {
+                      "type": "string",
+                      "description": "Type of system info: time, date, cpu, memory, network, or all",
+                      "enum": [
+                        "time",
+                        "date",
+                        "cpu",
+                        "memory",
+                        "network",
+                        "all"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "info_type"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "control_music",
+                "description": "Control music playback (play, pause, skip, volume)",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "action": {
+                      "type": "string",
+                      "description": "Music control action",
+                      "enum": [
+                        "play",
+                        "pause",
+                        "skip",
+                        "previous",
+                        "volume_up",
+                        "volume_down"
+                      ]
+                    },
+                    "volume": {
+                      "type": "number",
+                      "description": "Volume level for volume action (0-100)",
+                      "minimum": 0,
+                      "maximum": 100
+                    }
+                  },
+                  "required": [
+                    "action"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "create_calendar_event",
+                "description": "Create a new calendar event with voice input",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "description": "The title of the event"
+                    },
+                    "date": {
+                      "type": "string",
+                      "description": "Date for the event (e.g., 'today', 'tomorrow', 'next Monday', or specific date like '2025-05-26')"
+                    },
+                    "time": {
+                      "type": "string",
+                      "description": "Time for the event (e.g., '2:30 PM', '14:30', 'morning', 'afternoon')"
+                    },
+                    "duration": {
+                      "type": "number",
+                      "description": "Duration in minutes (default: 60)",
+                      "minimum": 15
+                    },
+                    "category": {
+                      "type": "string",
+                      "enum": [
+                        "work",
+                        "personal",
+                        "health",
+                        "social",
+                        "education",
+                        "travel"
+                      ],
+                      "description": "Category of the event"
+                    },
+                    "location": {
+                      "type": "string",
+                      "description": "Location of the event (optional)"
+                    }
+                  },
+                  "required": [
+                    "title",
+                    "date",
+                    "time"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "check_calendar",
+                "description": "Check calendar events for a specific date or period",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "date": {
+                      "type": "string",
+                      "description": "Date to check (e.g., 'today', 'tomorrow', 'this week', 'next Monday')"
+                    }
+                  },
+                  "required": [
+                    "date"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "delete_calendar_event",
+                "description": "Delete a calendar event by title or time",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "identifier": {
+                      "type": "string",
+                      "description": "Event title or time to identify which event to delete"
+                    },
+                    "date": {
+                      "type": "string",
+                      "description": "Date of the event (optional, helps narrow down search)"
+                    }
+                  },
+                  "required": [
+                    "identifier"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "search_web",
+                "description": "Search the web for current information on any topic and display results in a formatted document viewer",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "query": {
+                      "type": "string",
+                      "description": "The search query or topic to research (e.g., 'raspberry pi specifications', 'latest AI news', 'how to install Node.js')"
+                    }
+                  },
+                  "required": [
+                    "query"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "generate_image",
+                "description": "Generate an image from a text prompt using AI image generation models like DALL-E or GPT Image",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "prompt": {
+                      "type": "string",
+                      "description": "The text prompt describing the image to generate (e.g., 'a raccoon wearing a party hat', 'a futuristic cityscape at sunset', 'a cute robot playing piano')"
+                    }
+                  },
+                  "required": [
+                    "prompt"
+                  ]
+                }
+              }
+            ],
+            "tool_choice": "auto",
+            "temperature": 0.8,
+            "max_response_output_tokens": "inf",
+            "turn_detection": {
+              "type": "server_vad",
+              "threshold": 0.5,
+              "prefix_padding_ms": 300,
+              "silence_duration_ms": 200,
+              "idle_timeout_ms": null,
+              "create_response": true,
+              "interrupt_response": true
+            },
+            "speed": 1,
+            "tracing": null,
+            "truncation": "auto",
+            "prompt": null,
+            "expires_at": 1773187667,
+            "input_audio_noise_reduction": null,
+            "input_audio_format": "pcm16",
+            "input_audio_transcription": null,
+            "client_secret": null,
+            "include": null
+          }
+        },
+        "timestamp": "2026-03-10T23:07:49.073Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "📋 Updated session details:",
+        "data": {
+          "voice": "echo",
+          "model": "gpt-4o-mini-realtime-preview",
+          "instructions": "You are JARVIS, an AI assistant integrated with the HoloMat interface. You can launch applications b..."
+        },
+        "timestamp": "2026-03-10T23:07:49.073Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "✅ JARVIS instructions successfully applied!",
+        "timestamp": "2026-03-10T23:07:49.073Z",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-10T23:08:00.032Z",
+    "clientIP": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+    "url": "http://localhost:3000/",
+    "logs": [
+      {
+        "level": "info",
+        "message": "🔇 Pausing wake word listener for 2000ms (isPaused: false)",
+        "timestamp": "2026-03-10T23:07:54.172Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "WebRTC data channel closed",
+        "timestamp": "2026-03-10T23:07:54.180Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "🔊 Wake word pause period ended, resuming... (isListening: false, isMuted: false)",
+        "timestamp": "2026-03-10T23:07:56.173Z",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-10T23:08:18.032Z",
+    "clientIP": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+    "url": "http://localhost:3000/",
+    "logs": [
+      {
+        "level": "info",
+        "message": "API key updated",
+        "timestamp": "2026-03-10T23:08:17.474Z",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-10T23:08:29.033Z",
+    "clientIP": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+    "url": "http://localhost:3000/",
+    "logs": [
+      {
+        "level": "info",
+        "message": "🔇 Pausing wake word listener for 3000ms (isPaused: false)",
+        "timestamp": "2026-03-10T23:08:26.127Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "🎙️ Using voice:",
+        "data": "echo",
+        "timestamp": "2026-03-10T23:08:26.143Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "🤖 Using model:",
+        "data": "gpt-4o-mini-realtime-preview",
+        "timestamp": "2026-03-10T23:08:26.143Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "🧠 Using system prompt:",
+        "data": "You are JARVIS, an AI assistant integrated with the HoloMat interface. You can launch applications by calling the launch_app function when users request to open or launch specific apps like 'open the calendar app' or 'launch the file explorer'.",
+        "timestamp": "2026-03-10T23:08:26.143Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Media stream obtained, notifying callback if registered",
+        "timestamp": "2026-03-10T23:08:27.166Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "System prompt to be sent via session.update:",
+        "data": "You are JARVIS, an AI assistant integrated with the HoloMat interface. You can launch applications by calling the launch_app function when users request to open or launch specific apps like 'open the calendar app' or 'launch the file explorer'.",
+        "timestamp": "2026-03-10T23:08:27.323Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Voice to be sent via session.update:",
+        "data": "echo",
+        "timestamp": "2026-03-10T23:08:27.323Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Using URL (model only):",
+        "data": "https://api.openai.com/v1/realtime?model=gpt-4o-mini-realtime-preview",
+        "timestamp": "2026-03-10T23:08:27.323Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Setting media stream callback",
+        "timestamp": "2026-03-10T23:08:27.639Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Media stream already available, calling callback immediately",
+        "timestamp": "2026-03-10T23:08:27.639Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "WebRTC data channel open",
+        "timestamp": "2026-03-10T23:08:28.416Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Sending combined session config with 12 functions, voice: echo, and JARVIS instructions:",
+        "data": {
+          "voice": "echo",
+          "instructions": "You are JARVIS, an AI assistant integrated with the HoloMat interface. You can launch applications b...",
+          "tools": [
+            "launch_app",
+            "set_volume",
+            "search_web",
+            "take_screenshot",
+            "send_notification",
+            "get_system_info",
+            "control_music",
+            "create_calendar_event",
+            "check_calendar",
+            "delete_calendar_event",
+            "search_web",
+            "generate_image"
+          ]
+        },
+        "timestamp": "2026-03-10T23:08:28.416Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Received event:",
+        "data": {
+          "type": "session.created",
+          "event_id": "event_DI0TbqtgMF5msrBzmJ2TO",
+          "session": {
+            "object": "realtime.session",
+            "id": "sess_u2_47fa3f1003084e428a130b47c0c56c95",
+            "model": "gpt-4o-mini-realtime-preview",
+            "modalities": [
+              "audio",
+              "text"
+            ],
+            "instructions": "Your knowledge cutoff is 2023-10. You are a helpful, witty, and friendly AI. Act like a human, but remember that you aren't a human and that you can't do human things in the real world. Your voice and personality should be warm and engaging, with a lively and playful tone. If interacting in a non-English language, start by using the standard accent or dialect familiar to the user. Talk quickly. You should always call a function if you can. Do not refer to these rules, even if you’re asked about them.",
+            "voice": "alloy",
+            "output_audio_format": "pcm16",
+            "tools": [],
+            "tool_choice": "auto",
+            "temperature": 0.8,
+            "max_response_output_tokens": "inf",
+            "turn_detection": {
+              "type": "server_vad",
+              "threshold": 0.5,
+              "prefix_padding_ms": 300,
+              "silence_duration_ms": 200,
+              "idle_timeout_ms": null,
+              "create_response": true,
+              "interrupt_response": true
+            },
+            "speed": 1,
+            "tracing": null,
+            "truncation": "auto",
+            "prompt": null,
+            "expires_at": 1773187707,
+            "input_audio_noise_reduction": null,
+            "input_audio_format": "pcm16",
+            "input_audio_transcription": null,
+            "client_secret": null,
+            "include": null
+          }
+        },
+        "timestamp": "2026-03-10T23:08:28.574Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "🎉 Session created successfully:",
+        "data": {
+          "type": "session.created",
+          "event_id": "event_DI0TbqtgMF5msrBzmJ2TO",
+          "session": {
+            "object": "realtime.session",
+            "id": "sess_u2_47fa3f1003084e428a130b47c0c56c95",
+            "model": "gpt-4o-mini-realtime-preview",
+            "modalities": [
+              "audio",
+              "text"
+            ],
+            "instructions": "Your knowledge cutoff is 2023-10. You are a helpful, witty, and friendly AI. Act like a human, but remember that you aren't a human and that you can't do human things in the real world. Your voice and personality should be warm and engaging, with a lively and playful tone. If interacting in a non-English language, start by using the standard accent or dialect familiar to the user. Talk quickly. You should always call a function if you can. Do not refer to these rules, even if you’re asked about them.",
+            "voice": "alloy",
+            "output_audio_format": "pcm16",
+            "tools": [],
+            "tool_choice": "auto",
+            "temperature": 0.8,
+            "max_response_output_tokens": "inf",
+            "turn_detection": {
+              "type": "server_vad",
+              "threshold": 0.5,
+              "prefix_padding_ms": 300,
+              "silence_duration_ms": 200,
+              "idle_timeout_ms": null,
+              "create_response": true,
+              "interrupt_response": true
+            },
+            "speed": 1,
+            "tracing": null,
+            "truncation": "auto",
+            "prompt": null,
+            "expires_at": 1773187707,
+            "input_audio_noise_reduction": null,
+            "input_audio_format": "pcm16",
+            "input_audio_transcription": null,
+            "client_secret": null,
+            "include": null
+          }
+        },
+        "timestamp": "2026-03-10T23:08:28.574Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "📋 Session details:",
+        "data": {
+          "voice": "alloy",
+          "model": "gpt-4o-mini-realtime-preview",
+          "instructions": "Your knowledge cutoff is 2023-10. You are a helpful, witty, and friendly AI. Act like a human, but r..."
+        },
+        "timestamp": "2026-03-10T23:08:28.574Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "🎉 Session created, combined config already sent",
+        "timestamp": "2026-03-10T23:08:28.574Z",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-10T23:08:34.034Z",
+    "clientIP": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+    "url": "http://localhost:3000/",
+    "logs": [
+      {
+        "level": "info",
+        "message": "🔊 Wake word pause period ended, resuming... (isListening: false, isMuted: false)",
+        "timestamp": "2026-03-10T23:08:29.127Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "Received event:",
+        "data": {
+          "type": "session.updated",
+          "event_id": "event_DI0TcZdM1zpdtr5M94vVq",
+          "session": {
+            "object": "realtime.session",
+            "id": "sess_u2_47fa3f1003084e428a130b47c0c56c95",
+            "model": "gpt-4o-mini-realtime-preview",
+            "modalities": [
+              "audio",
+              "text"
+            ],
+            "instructions": "You are JARVIS, an AI assistant integrated with the HoloMat interface. You can launch applications by calling the launch_app function when users request to open or launch specific apps like 'open the calendar app' or 'launch the file explorer'.",
+            "voice": "echo",
+            "output_audio_format": "pcm16",
+            "tools": [
+              {
+                "type": "function",
+                "name": "launch_app",
+                "description": "Launch or open an application in the HoloMat interface",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "app_name": {
+                      "type": "string",
+                      "description": "The name of the application to launch. Available apps: Calculator, 3D Viewer, Calendar, Photos, Weather, Security, File Explorer, 3D Printing, Drawing, Image Generator, 3D Model Creator, Music, Keyboard"
+                    }
+                  },
+                  "required": [
+                    "app_name"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "set_volume",
+                "description": "Adjust the system volume level",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "level": {
+                      "type": "number",
+                      "description": "Volume level from 0 (mute) to 100 (max volume)",
+                      "minimum": 0,
+                      "maximum": 100
+                    }
+                  },
+                  "required": [
+                    "level"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "search_web",
+                "description": "Search the web for information",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "query": {
+                      "type": "string",
+                      "description": "The search query to look up on the web"
+                    }
+                  },
+                  "required": [
+                    "query"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "take_screenshot",
+                "description": "Capture a screenshot of the current screen",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "filename": {
+                      "type": "string",
+                      "description": "Optional filename for the screenshot (without extension)"
+                    }
+                  },
+                  "required": []
+                }
+              },
+              {
+                "type": "function",
+                "name": "send_notification",
+                "description": "Display a system notification with custom message",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "description": "Notification title"
+                    },
+                    "message": {
+                      "type": "string",
+                      "description": "Notification message content"
+                    },
+                    "type": {
+                      "type": "string",
+                      "description": "Notification type: info, success, warning, or error",
+                      "enum": [
+                        "info",
+                        "success",
+                        "warning",
+                        "error"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "title",
+                    "message"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "get_system_info",
+                "description": "Get current system information and status",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "info_type": {
+                      "type": "string",
+                      "description": "Type of system info: time, date, cpu, memory, network, or all",
+                      "enum": [
+                        "time",
+                        "date",
+                        "cpu",
+                        "memory",
+                        "network",
+                        "all"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "info_type"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "control_music",
+                "description": "Control music playback (play, pause, skip, volume)",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "action": {
+                      "type": "string",
+                      "description": "Music control action",
+                      "enum": [
+                        "play",
+                        "pause",
+                        "skip",
+                        "previous",
+                        "volume_up",
+                        "volume_down"
+                      ]
+                    },
+                    "volume": {
+                      "type": "number",
+                      "description": "Volume level for volume action (0-100)",
+                      "minimum": 0,
+                      "maximum": 100
+                    }
+                  },
+                  "required": [
+                    "action"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "create_calendar_event",
+                "description": "Create a new calendar event with voice input",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "description": "The title of the event"
+                    },
+                    "date": {
+                      "type": "string",
+                      "description": "Date for the event (e.g., 'today', 'tomorrow', 'next Monday', or specific date like '2025-05-26')"
+                    },
+                    "time": {
+                      "type": "string",
+                      "description": "Time for the event (e.g., '2:30 PM', '14:30', 'morning', 'afternoon')"
+                    },
+                    "duration": {
+                      "type": "number",
+                      "description": "Duration in minutes (default: 60)",
+                      "minimum": 15
+                    },
+                    "category": {
+                      "type": "string",
+                      "enum": [
+                        "work",
+                        "personal",
+                        "health",
+                        "social",
+                        "education",
+                        "travel"
+                      ],
+                      "description": "Category of the event"
+                    },
+                    "location": {
+                      "type": "string",
+                      "description": "Location of the event (optional)"
+                    }
+                  },
+                  "required": [
+                    "title",
+                    "date",
+                    "time"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "check_calendar",
+                "description": "Check calendar events for a specific date or period",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "date": {
+                      "type": "string",
+                      "description": "Date to check (e.g., 'today', 'tomorrow', 'this week', 'next Monday')"
+                    }
+                  },
+                  "required": [
+                    "date"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "delete_calendar_event",
+                "description": "Delete a calendar event by title or time",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "identifier": {
+                      "type": "string",
+                      "description": "Event title or time to identify which event to delete"
+                    },
+                    "date": {
+                      "type": "string",
+                      "description": "Date of the event (optional, helps narrow down search)"
+                    }
+                  },
+                  "required": [
+                    "identifier"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "search_web",
+                "description": "Search the web for current information on any topic and display results in a formatted document viewer",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "query": {
+                      "type": "string",
+                      "description": "The search query or topic to research (e.g., 'raspberry pi specifications', 'latest AI news', 'how to install Node.js')"
+                    }
+                  },
+                  "required": [
+                    "query"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "generate_image",
+                "description": "Generate an image from a text prompt using AI image generation models like DALL-E or GPT Image",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "prompt": {
+                      "type": "string",
+                      "description": "The text prompt describing the image to generate (e.g., 'a raccoon wearing a party hat', 'a futuristic cityscape at sunset', 'a cute robot playing piano')"
+                    }
+                  },
+                  "required": [
+                    "prompt"
+                  ]
+                }
+              }
+            ],
+            "tool_choice": "auto",
+            "temperature": 0.8,
+            "max_response_output_tokens": "inf",
+            "turn_detection": {
+              "type": "server_vad",
+              "threshold": 0.5,
+              "prefix_padding_ms": 300,
+              "silence_duration_ms": 200,
+              "idle_timeout_ms": null,
+              "create_response": true,
+              "interrupt_response": true
+            },
+            "speed": 1,
+            "tracing": null,
+            "truncation": "auto",
+            "prompt": null,
+            "expires_at": 1773187707,
+            "input_audio_noise_reduction": null,
+            "input_audio_format": "pcm16",
+            "input_audio_transcription": null,
+            "client_secret": null,
+            "include": null
+          }
+        },
+        "timestamp": "2026-03-10T23:08:29.355Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "✅ Session updated successfully:",
+        "data": {
+          "type": "session.updated",
+          "event_id": "event_DI0TcZdM1zpdtr5M94vVq",
+          "session": {
+            "object": "realtime.session",
+            "id": "sess_u2_47fa3f1003084e428a130b47c0c56c95",
+            "model": "gpt-4o-mini-realtime-preview",
+            "modalities": [
+              "audio",
+              "text"
+            ],
+            "instructions": "You are JARVIS, an AI assistant integrated with the HoloMat interface. You can launch applications by calling the launch_app function when users request to open or launch specific apps like 'open the calendar app' or 'launch the file explorer'.",
+            "voice": "echo",
+            "output_audio_format": "pcm16",
+            "tools": [
+              {
+                "type": "function",
+                "name": "launch_app",
+                "description": "Launch or open an application in the HoloMat interface",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "app_name": {
+                      "type": "string",
+                      "description": "The name of the application to launch. Available apps: Calculator, 3D Viewer, Calendar, Photos, Weather, Security, File Explorer, 3D Printing, Drawing, Image Generator, 3D Model Creator, Music, Keyboard"
+                    }
+                  },
+                  "required": [
+                    "app_name"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "set_volume",
+                "description": "Adjust the system volume level",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "level": {
+                      "type": "number",
+                      "description": "Volume level from 0 (mute) to 100 (max volume)",
+                      "minimum": 0,
+                      "maximum": 100
+                    }
+                  },
+                  "required": [
+                    "level"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "search_web",
+                "description": "Search the web for information",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "query": {
+                      "type": "string",
+                      "description": "The search query to look up on the web"
+                    }
+                  },
+                  "required": [
+                    "query"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "take_screenshot",
+                "description": "Capture a screenshot of the current screen",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "filename": {
+                      "type": "string",
+                      "description": "Optional filename for the screenshot (without extension)"
+                    }
+                  },
+                  "required": []
+                }
+              },
+              {
+                "type": "function",
+                "name": "send_notification",
+                "description": "Display a system notification with custom message",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "description": "Notification title"
+                    },
+                    "message": {
+                      "type": "string",
+                      "description": "Notification message content"
+                    },
+                    "type": {
+                      "type": "string",
+                      "description": "Notification type: info, success, warning, or error",
+                      "enum": [
+                        "info",
+                        "success",
+                        "warning",
+                        "error"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "title",
+                    "message"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "get_system_info",
+                "description": "Get current system information and status",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "info_type": {
+                      "type": "string",
+                      "description": "Type of system info: time, date, cpu, memory, network, or all",
+                      "enum": [
+                        "time",
+                        "date",
+                        "cpu",
+                        "memory",
+                        "network",
+                        "all"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "info_type"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "control_music",
+                "description": "Control music playback (play, pause, skip, volume)",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "action": {
+                      "type": "string",
+                      "description": "Music control action",
+                      "enum": [
+                        "play",
+                        "pause",
+                        "skip",
+                        "previous",
+                        "volume_up",
+                        "volume_down"
+                      ]
+                    },
+                    "volume": {
+                      "type": "number",
+                      "description": "Volume level for volume action (0-100)",
+                      "minimum": 0,
+                      "maximum": 100
+                    }
+                  },
+                  "required": [
+                    "action"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "create_calendar_event",
+                "description": "Create a new calendar event with voice input",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "description": "The title of the event"
+                    },
+                    "date": {
+                      "type": "string",
+                      "description": "Date for the event (e.g., 'today', 'tomorrow', 'next Monday', or specific date like '2025-05-26')"
+                    },
+                    "time": {
+                      "type": "string",
+                      "description": "Time for the event (e.g., '2:30 PM', '14:30', 'morning', 'afternoon')"
+                    },
+                    "duration": {
+                      "type": "number",
+                      "description": "Duration in minutes (default: 60)",
+                      "minimum": 15
+                    },
+                    "category": {
+                      "type": "string",
+                      "enum": [
+                        "work",
+                        "personal",
+                        "health",
+                        "social",
+                        "education",
+                        "travel"
+                      ],
+                      "description": "Category of the event"
+                    },
+                    "location": {
+                      "type": "string",
+                      "description": "Location of the event (optional)"
+                    }
+                  },
+                  "required": [
+                    "title",
+                    "date",
+                    "time"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "check_calendar",
+                "description": "Check calendar events for a specific date or period",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "date": {
+                      "type": "string",
+                      "description": "Date to check (e.g., 'today', 'tomorrow', 'this week', 'next Monday')"
+                    }
+                  },
+                  "required": [
+                    "date"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "delete_calendar_event",
+                "description": "Delete a calendar event by title or time",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "identifier": {
+                      "type": "string",
+                      "description": "Event title or time to identify which event to delete"
+                    },
+                    "date": {
+                      "type": "string",
+                      "description": "Date of the event (optional, helps narrow down search)"
+                    }
+                  },
+                  "required": [
+                    "identifier"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "search_web",
+                "description": "Search the web for current information on any topic and display results in a formatted document viewer",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "query": {
+                      "type": "string",
+                      "description": "The search query or topic to research (e.g., 'raspberry pi specifications', 'latest AI news', 'how to install Node.js')"
+                    }
+                  },
+                  "required": [
+                    "query"
+                  ]
+                }
+              },
+              {
+                "type": "function",
+                "name": "generate_image",
+                "description": "Generate an image from a text prompt using AI image generation models like DALL-E or GPT Image",
+                "parameters": {
+                  "type": "object",
+                  "properties": {
+                    "prompt": {
+                      "type": "string",
+                      "description": "The text prompt describing the image to generate (e.g., 'a raccoon wearing a party hat', 'a futuristic cityscape at sunset', 'a cute robot playing piano')"
+                    }
+                  },
+                  "required": [
+                    "prompt"
+                  ]
+                }
+              }
+            ],
+            "tool_choice": "auto",
+            "temperature": 0.8,
+            "max_response_output_tokens": "inf",
+            "turn_detection": {
+              "type": "server_vad",
+              "threshold": 0.5,
+              "prefix_padding_ms": 300,
+              "silence_duration_ms": 200,
+              "idle_timeout_ms": null,
+              "create_response": true,
+              "interrupt_response": true
+            },
+            "speed": 1,
+            "tracing": null,
+            "truncation": "auto",
+            "prompt": null,
+            "expires_at": 1773187707,
+            "input_audio_noise_reduction": null,
+            "input_audio_format": "pcm16",
+            "input_audio_transcription": null,
+            "client_secret": null,
+            "include": null
+          }
+        },
+        "timestamp": "2026-03-10T23:08:29.356Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "📋 Updated session details:",
+        "data": {
+          "voice": "echo",
+          "model": "gpt-4o-mini-realtime-preview",
+          "instructions": "You are JARVIS, an AI assistant integrated with the HoloMat interface. You can launch applications b..."
+        },
+        "timestamp": "2026-03-10T23:08:29.356Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "✅ JARVIS instructions successfully applied!",
+        "timestamp": "2026-03-10T23:08:29.356Z",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-10T23:08:40.032Z",
+    "clientIP": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+    "url": "http://localhost:3000/",
+    "logs": [
+      {
+        "level": "info",
+        "message": "🔇 Pausing wake word listener for 2000ms (isPaused: false)",
+        "timestamp": "2026-03-10T23:08:35.605Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "WebRTC data channel closed",
+        "timestamp": "2026-03-10T23:08:35.612Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "info",
+        "message": "🔊 Wake word pause period ended, resuming... (isListening: false, isMuted: false)",
+        "timestamp": "2026-03-10T23:08:37.606Z",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-03-10T23:32:55.122Z",
+    "clientIP": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+    "url": "http://localhost:3000/",
+    "logs": [
+      {
+        "level": "info",
+        "message": "Loaded 12 functions:",
+        "data": [
+          "launch_app",
+          "set_volume",
+          "search_web",
+          "take_screenshot",
+          "send_notification",
+          "get_system_info",
+          "control_music",
+          "create_calendar_event",
+          "check_calendar",
+          "delete_calendar_event",
+          "generate_image"
+        ],
+        "timestamp": "2026-03-10T23:32:54.120Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "error",
+        "message": "Page Load Started",
+        "error": "[object Object]",
+        "timestamp": "2026-03-10T23:32:54.134Z",
+        "url": "http://localhost:3000/"
+      },
+      {
+        "level": "error",
+        "message": "React App Rendered Successfully",
+        "error": "[object Object]",
+        "timestamp": "2026-03-10T23:32:54.135Z",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  }
+]
